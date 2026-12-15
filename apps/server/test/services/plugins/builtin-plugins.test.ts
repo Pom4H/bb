@@ -591,6 +591,7 @@ describe("builtin plugin reconciliation", () => {
       "monaco-editor": false,
       "plugin-api-docs": false,
       workflows: false,
+      "generative-ui": true,
       "provider-usage": true,
       "concurrency-limit": true,
       "scheduled-send": true,
@@ -601,6 +602,7 @@ describe("builtin plugin reconciliation", () => {
   });
 
   it.each([
+    ["generative-ui", "bb--generative-ui"],
     ["provider-usage", "bb--provider-usage"],
     ["provider-retry", "provider-retry"],
   ])(

@@ -46,6 +46,7 @@ const EXPECTED_RUNNING_BUILTIN_PLUGINS = [
   "push-notifications",
   "connect",
   "custom-instructions",
+  "bb--generative-ui",
   "inline-vis",
   "keep-awake",
   "pdf-preview",
