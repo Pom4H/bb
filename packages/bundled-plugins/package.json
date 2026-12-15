@@ -42,6 +42,7 @@
     "bb-plugin-provider-codex": "workspace:*",
     "bb-plugin-provider-pi": "workspace:*",
     "bb-plugin-provider-retry": "workspace:*",
+    "bb-plugin-bb--generative-ui": "workspace:*",
     "bb-plugin-bb--provider-usage": "workspace:*",
     "bb-plugin-push-notifications": "workspace:*",
     "bb-plugin-bb--mcp": "workspace:*",

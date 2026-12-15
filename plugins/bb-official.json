@@ -42,6 +42,10 @@
     "category": "plugin-development",
     "screenshots": []
   },
+  "generative-ui": {
+    "category": "thread-content",
+    "screenshots": []
+  },
   "inline-vis": {
     "category": "thread-content",
     "screenshots": []

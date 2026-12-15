@@ -106,6 +106,11 @@ export const BUILTIN_PLUGINS = [
     defaultEnabled: false,
   },
   {
+    name: "generative-ui",
+    pluginId: "bb--generative-ui",
+    defaultEnabled: true,
+  },
+  {
     name: "inline-vis",
     pluginId: "inline-vis",
     defaultEnabled: true,
